@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --bg-color : #000;
+    --text-color : #fff;
+    --btn-bg-color : #f6ee03;
+    --btn-text-color : #000;
+}
+
+[data-theme = "dark"]{
+    --bg-color : #fff;
+    --text-color : #000; 
+    --btn-bg-color : #000;
+    --btn-text-color : #f6ee03; 
+}
+
+[data-theme = "blue"]{
+    --bg-color : #0430f6;
+    --text-color : #b50c0c; 
+    --btn-bg-color : #7b016f;
+    --btn-text-color : #f6ad03; 
+}
+body {
+    background-color: var(--bg-color);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    margin-bottom: 10px;
+}
+
+.container .change-theme-btn{
+    background-color: var(--btn-bg-color) ;
+    color: var(--btn-text-color);
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    gap: 10px
+}
+
+
+/* body.light {
+    background-color: rgb(159, 76, 237);
+}
+body.dark {
+    background-color: rgb(220, 43, 43);
+}
+
+.container {
+   width: 100%;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center; 
+   flex-direction: column;
+   gap: 25px;
+}
+.container h1 {
+    color: rgb(246, 234, 7);
+}
+.container .change-theme-btn.light  {
+    padding: 12px 20px;
+    border: none;
+    background-color: #f7c706;
+    font-size: 20px;
+    color: #000;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.container .change-theme-btn.dark {
+    padding: 12px 20px;
+    border: none;
+    background-color: #3e09fc;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+}  */
